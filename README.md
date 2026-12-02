@@ -43,9 +43,10 @@
 ## Private Engagements
 | Project       | Engagement Type | Description | Report |
 |-------------------|-----------------|-------------|------|
+| Zama Confidential Wrapper (Solidity) | B612 Security Audit | Smart contract security review for a privacy-focused DeFi protocol. | — |
 | Somnia Network Update (Solidity) | Sherlock Collaborative Audit | Security review of updated smart contracts within the Somnia ecosystem. | — |
-| Zama Confidential DeFi (Solidity) | B12Sec Audit (formerly Burrasec) | Smart contract security review for a privacy-focused DeFi protocol. | — |
-|Stocks.ink (Solidity) | Sherlock Collaborative Audit | Stocks.ink is a launchpad for tokenized stock treasuries: tokens backed by tokenized real-world stocks trade on a bonding curve that graduates into a Uniswap V4 pool with TWAMM orders, with staking, redemption and holder governance over the on-chain treasury. | |
+| Zama Confidential DeFi (Solidity) | B612 Security Audit (formerly BurraSec) | Smart contract security review for a privacy-focused DeFi protocol. | — |
+|Shares.ink (Solidity) | Sherlock Collaborative Audit | Shares.ink is a launchpad for tokenized stock treasuries: tokens backed by tokenized real-world stocks trade on a bonding curve that graduates into a Uniswap V4 pool with TWAMM orders, with staking, redemption and holder governance over the on-chain treasury. | |
 |GetPicks (Solidity) | Sherlock Collaborative Audit | Picks Arena is an on-chain engine for peer-to-peer pick'em contests that locks signed entries in isolated vault pairs, verifies revealed picks against finalized markets, and settles authority-signed prizes under hard payout bounds. | |
 |Paydify Update 3 (Solidity) | Sherlock Collaborative Audit | Paydify is a smart contract escrow protocol that brings traditional e-commerce payment lifecycles, including authorizations, captures, and refunds on-chain. | |
 |Paydify Update 2 (Solidity) | Sherlock Collaborative Audit | Paydify is a smart contract escrow protocol that brings traditional e-commerce payment lifecycles, including authorizations, captures, and refunds on-chain. | |
