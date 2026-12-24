@@ -1,118 +1,114 @@
-# Kirkeelee — Independent Web3 Smart Contract Auditor & Security Researcher
+# Kirkeelee | Smart Contract Auditor & Blockchain Security Researcher
 
-**Independent Smart Contract Auditor & Blockchain Security Researcher** specializing in manual security reviews, formal verification (Certora), invariant testing, and fuzzing across **EVM (Solidity)**, **Stellar Soroban (Rust)**, **Move**, **Cairo (Starknet)**, **Rust L1s**, **Go**, and **Confidential DeFi (Zama FHE / FHEVM)**.
+**Independent Security Auditor** specializing in **smart contract audits**, **formal verification**, and **blockchain security** for DeFi protocols, cross-chain infrastructure, and Web3 applications.
 
-📊 **100+ High & Medium findings · 30+ public contests · 20+ private engagements · 1st, 2nd & 3rd place Sherlock finishes**
+📊 **100+ High & Medium findings · 30+ public contests · 20+ private engagements · 1st, 2nd & 3rd place finishes**
 
-🔍 **Audit Services:** Solidity Audits · Rust & Stellar Soroban Audits · Move Audits · Cairo (Starknet) Audits · Go Audits · Certora Formal Verification · DeFi & Cross-Chain Security Reviews
+🔍 **Audit Services:** Solidity Audits | Rust Audits | Move Audits | Cairo Audits | Go Audits | Security Consulting
 
-🌐 **Audit Reports & Agent Context:** [Public Audit Reports](https://github.com/Kirkeelee/AuditReports) · [llms.txt](https://raw.githubusercontent.com/Kirkeelee/Kirkeelee/main/llms.txt)
-
-📫 **Book an Audit:** [Telegram (@Oxker2)](https://t.me/Oxker2) · [X (@kirkeelee)](https://x.com/kirkeelee)
+📫 **Book an Audit:** [X (@kirkeelee)](https://x.com/kirkeelee) | [Telegram (@Oxker2)](https://t.me/Oxker2)
 
 ---
 
 ## 🛡️ Security Expertise
 
-- **Smart Contract Security Audits** (Solidity, Rust / Stellar Soroban, Move, Cairo / Starknet, Golang)
-- **DeFi Protocol Security Reviews** (Lending, ERC-4626 Vaults, Uniswap V4 Hooks, Perpetuals, Stablecoins, RWA, Oracles)
-- **Cross-Chain Bridge & L1 Infrastructure Audits** (LayerZero OFT, Hyperlane, Circle CCTP, Hyperliquid, Light Clients, System Contracts)
-- **Confidential DeFi & FHE Audits** (Zama FHE / FHEVM)
-- **Formal Verification & Invariant Testing** (Certora Prover, Foundry Stateful Fuzzing, Executable PoCs)
+- **Smart Contract Security Audits** (Solidity, Move, Rust, Cairo, Golang)  
+- **DeFi Protocol Security Reviews**  
+- **Cross-chain Bridge & Infrastructure Audits**  
+- **Formal Verification & Invariant Testing**  
 
 ---
 
 ## 🏆 Notable Contest Wins
 
-| Project | Stack | Rank |
-|---|---|---|
-| [Index x Morpho Leverage Integration](https://audits.sherlock.xyz/contests/585) | Solidity (Morpho) | 🥇 1st Place |
-| [xKeeper](https://audits.sherlock.xyz/contests/248) | Solidity | 🥈 2nd Place |
-| [Rova](https://audits.sherlock.xyz/contests/498) | Solidity, Move | 🥉 3rd Place |
-| Covalent - EWM Light Client | Solidity | 🥉 3rd Place |
-| LoopFi | Solidity | 🥉 3rd Place |
-| Gamma Liquidity Management | Solidity | 7th Place |
-| Midas - Instant Minter/Redeemer | Solidity (RWA) | 7th Place |
-| Tokemak | Solidity (ERC-4626 / FV) | 7th Place |
-| Kwenta x Perennial Integration Update | Solidity | 7th Place |
-| AXION | Solidity | 9th Place |
-| Super DCA Liquidity Network | Solidity (Uniswap V4 Hooks) | 9th Place |
+| Project                                | Rank       |
+|---------------------------------------|-------------|
+| Index x Morpho Leverage Integration (Solidity)| 🥇 1st Place      |
+| xKeeper (Solidity)                      | 🥈 2nd Place      |
+| Rova (Solidity, Move)                  | 🥉 3rd Place      |
+| Covalent - EWM Light Client (Solidity)  | 🥉 3rd Place      |
+| LoopFi (Solidity)                       | 🥉 3rd Place      |
+| Gamma Liquidity Management (Solidity)  | 7th Place      |
+| Midas - Instant Minter/Redeemer (Solidity) | 7th Place      |
+| Tokemak (Solidity)                      | 7th Place      |
+| Kwenta x Perennial Integration Update (Solidity)| 7th Place      |
+| AXION (Solidity)                       | 9th Place      |
+|Super DCA Liquidity Network (Solidity)  | 9th Place   |
+
 
 ---
 
-## 📂 Private Engagements
+# My Audit Portfolio
 
-| Project | Engagement Type | Description | Report |
-|---|---|---|---|
-| Zama Confidential Wrapper (Solidity, FHE) | B612 Security Audit | Smart contract security review for a privacy-focused FHE/FHEVM DeFi wrapper protocol. | — |
+## Private Engagements
+| Project       | Engagement Type | Description | Report |
+|-------------------|-----------------|-------------|------|
+| Zama Confidential Wrapper (Solidity) | B612 Security Audit | Smart contract security review for a privacy-focused DeFi protocol. | — |
 | Somnia Network Update (Solidity) | Sherlock Collaborative Audit | Security review of updated smart contracts within the Somnia ecosystem. | — |
-| Zama Confidential DeFi (Solidity, FHE) | B612 Security Audit (formerly BurraSec) | Smart contract security review for a privacy-focused FHE/FHEVM DeFi protocol. | — |
-| Shares.ink (Solidity) | Sherlock Collaborative Audit | Launchpad for tokenized stock treasuries: tokens backed by tokenized real-world stocks trade on a bonding curve that graduates into a Uniswap V4 pool with TWAMM orders, with staking, redemption, and holder governance over the on-chain treasury. | — |
-| GetPicks (Solidity) | Sherlock Collaborative Audit | Picks Arena is an on-chain engine for peer-to-peer pick'em contests that locks signed entries in isolated vault pairs, verifies revealed picks against finalized markets, and settles authority-signed prizes under hard payout bounds. | — |
-| Paydify Update 3 (Solidity) | Sherlock Collaborative Audit | Smart contract escrow protocol bringing traditional e-commerce payment lifecycles (authorizations, captures, and refunds) on-chain. | — |
-| Paydify Update 2 (Solidity) | Sherlock Collaborative Audit | Smart contract escrow protocol bringing traditional e-commerce payment lifecycles (authorizations, captures, and refunds) on-chain. | — |
-| Paydify Update (Solidity) | Sherlock Collaborative Audit | Smart contract escrow protocol bringing traditional e-commerce payment lifecycles (authorizations, captures, and refunds) on-chain. | — |
-| Noon Capital (Solidity) | Sherlock Collaborative Audit | Cross-chain stablecoin protocol (USN) with staking vaults and LayerZero OFT / Hyperlane bridging, paired with a governance token (NOON) featuring staking, vesting, and time-weighted reward distribution. | [Report](https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.07.21%20-%20Final%20-%20Noon%20Capital%20Collaborative%20Audit%20Report%201784634533.pdf) |
-| Summer.fi (Solidity) | Sherlock Collaborative Audit | Decentralized yield protocol bringing tokenized Real World Assets (RWAs) natively into DeFi via a WisdomTree integration routing aggregated user liquidity into institutional-grade asset strategies. | — |
-| Somnia Network (Solidity) | Sherlock Collaborative Audit | Token swap project focused on stablecoin conversions and onboarding flows. | — |
-| Paydify (Solidity) | Sherlock Collaborative Audit | Smart contract escrow protocol bringing traditional e-commerce payment lifecycles (authorizations, captures, and refunds) on-chain. | — |
-| NUVA Finance (Solidity) | Sherlock Collaborative Audit | Cross-chain yield protocol built around a multi-layered vault architecture with a dedicated router for deposits and asynchronous asset withdrawals. | — |
-| Autopilot (Solidity) | Sherlock Collaborative Audit | Decentralized parlay and flex betting platform leveraging gasless meta-transactions. | — |
-| 40Acres Finance Update (Solidity) | Sherlock Collaborative Audit | DeFi protocol to lend, borrow, and automate strategies for vote-escrow NFT holders (veAERO & veVELO). | — |
-| Elitra (Solidity) | Sherlock Collaborative Audit | Cross-chain yield orchestration protocol utilizing ERC-4626 vaults to automate asset bridging and strategy execution via Circle CCTP and LayerZero adapters. | — |
-| Dorado Games (Solidity, TypeScript) | Sherlock Collaborative Audit | On-chain multiplayer crash game with commit/reveal scheme for provably fair crash points. | — |
-| 40Acres Finance (Solidity) | Sherlock Collaborative Audit | DeFi protocol to lend, borrow, and automate strategies for vote-escrow NFT holders (veAERO & veVELO). | — |
-| C8ntinuum Launchpad (Solidity) | Solo Audit | Decentralized launchpad for token creation, funding, and trading via bonding curves. | [Report](https://github.com/Kirkeelee/AuditReports/blob/main/Security%20Review%20For%20C8ntinuum%20Launchpad%20Protocol.pdf) |
-| ProvLabs Nu Blockchain (Solidity, Rust, Go) | Sherlock Collaborative Audit | Blockchain platform enabling global access to real-world assets with no minimums or lockups. | [Report](https://github.com/Kirkeelee/AuditReports/blob/main/Nuva.pdf) |
-| Sake Finance (Solidity) | Sherlock Collaborative Audit | Transparent yield platform generating sustainable returns from on-chain and RWA sources. | — |
-| Bounce (Solidity) | Guardian Audits | Permissionless non-custodial leveraged token platform built on Hyperliquid enabling mint/redeem of leveraged tokens (up to 10x) backed by Hyperliquid perpetual futures contracts. | [Report](https://github.com/GuardianAudits/Audits/blob/main/Bounce/Bounce_Leveraged_Token_Protocol_Review_report.pdf) |
-| 3Jane (Solidity) | Sherlock Collaborative Audit | Credit-based money market enabling unsecured credit lines backed by verifiable crypto proofs. | [Report](https://github.com/Kirkeelee/AuditReports/blob/main/2025.08.26%20-%20Final%20-%203Jane%20Collaborative%20Audit%20Report%201756227448.pdf) |
-| Seamless Protocol - Leverage Tokens (Solidity) | Sherlock Collaborative Audit | Leverage tokens simplifying complex DeFi strategies into tradeable ERC-20 tokens. | [Report](https://github.com/Kirkeelee/AuditReports/blob/main/2025.06.05%20-%20Final%20-%20Seamless%20Protocol%20Collaborative%20Audit%20Report%201749131188.pdf) |
+| Zama Confidential DeFi (Solidity) | B612 Security Audit (formerly BurraSec) | Smart contract security review for a privacy-focused DeFi protocol. | — |
+|Shares.ink (Solidity) | Sherlock Collaborative Audit | Shares.ink is a launchpad for tokenized stock treasuries: tokens backed by tokenized real-world stocks trade on a bonding curve that graduates into a Uniswap V4 pool with TWAMM orders, with staking, redemption and holder governance over the on-chain treasury. | |
+|GetPicks (Solidity) | Sherlock Collaborative Audit | Picks Arena is an on-chain engine for peer-to-peer pick'em contests that locks signed entries in isolated vault pairs, verifies revealed picks against finalized markets, and settles authority-signed prizes under hard payout bounds. | |
+|Paydify Update 3 (Solidity) | Sherlock Collaborative Audit | Paydify is a smart contract escrow protocol that brings traditional e-commerce payment lifecycles, including authorizations, captures, and refunds on-chain. | |
+|Paydify Update 2 (Solidity) | Sherlock Collaborative Audit | Paydify is a smart contract escrow protocol that brings traditional e-commerce payment lifecycles, including authorizations, captures, and refunds on-chain. | |
+|Paydify Update (Solidity) |  Sherlock Collaborative Audit | Paydify is a smart contract escrow protocol that brings traditional e-commerce payment lifecycles, including authorizations, captures, and refunds on-chain.  | | 
+|Noon Capital (Solidity) | Sherlock Collaborative Audit |   A cross-chain stablecoin protocol (USN) with staking vaults and OFT/Hyperlane bridging, paired with a governance token (NOON) featuring staking, vesting, and time-weighted reward distribution. | [Report](https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.07.21%20-%20Final%20-%20Noon%20Capital%20Collaborative%20Audit%20Report%201784634533.pdf) |
+|Summer.fi (Solidity) | Sherlock Collaborative Audit  |   A decentralized yield protocol that brings tokenized Real World Assets (RWAs) natively into DeFi by leveraging a specialized WisdomTree integration to route aggregated user liquidity directly into secure, institutional-grade asset strategies.|   |
+|Somnia Network (Solidity) | Sherlock Collaborative Audit | A token swap project focused on stablecoin conversions and onboarding flows. |      |
+|Paydify (Solidity) |  Sherlock Collaborative Audit     |  Paydify is a smart contract escrow protocol that brings traditional e-commerce payment lifecycles, including authorizations, captures, and refunds on-chain. | |
+|NUVA finance (Solidity) | Sherlock Collaborative Audit  |   Nuva Finance is a cross-chain yield protocol built around a multi-layered vault architecture. It uses a dedicated router system to securely manage straightforward user deposits while coordinating complex, asynchronous asset withdrawals.| |
+|Autopilot (Solidity) | Sherlock Collaborative Audit   |  A decentralized parlay and flex betting platform leveraging gasless meta-transactions to streamline user interactions. | |
+|40acres Finance Update (Solidity)|Sherlock Collaborative Audit | 40Acres is the leading DeFi protocol to lend, borrow, and automate strategies for vote escrow NFTs holders, like veAERO & veVELO.|   |
+|Elitra (Solidity)  | Sherlock Collaborative Audit | Elitra is a cross-chain yield orchestration protocol utilizing ERC-4626 vaults to automate asset bridging and strategy execution via Circle CCTP and LayerZero adapters.  | |
+|Dorado Games (Solidity, Typescript)  |   Sherlock Collaborative Audit |An onchain multiplayer crash game with commit/reveal scheme for provably fair crash points.    |  |
+|40acres Finance (Solidity)    | Sherlock Collaborative Audit |  40Acres is the leading DeFi protocol to lend, borrow, and automate strategies for vote escrow NFTs holders, like veAERO & veVELO.    |      |
+|C8ntinuum Launchpad (Solidity)  |  Solo Audit | The Decentralized launchpad for token creation, funding, and trading via bonding curves. | [Report](https://github.com/Kirkeelee/AuditReports/blob/main/Security%20Review%20For%20C8ntinuum%20Launchpad%20Protocol.pdf)|
+|ProvLabs Nu Blockchain (Solidity, Rust, Go)   |Sherlock Collaborative Audit  |Blockchain platform enabling global access to real-world assets with no minimums or lockups.| [Report](https://github.com/Kirkeelee/AuditReports/blob/main/Nuva.pdf)  |
+|Sake Finance (Solidity) | Sherlock Collaborative Audit  | Transparent yield platform generating sustainable returns from onchain and RWA sources.  |   |
+|Bounce (Solidity)   |Guardian Audits   | Bounce.Tech is a permissionless non-custodial leveraged token platform built on Hyperliquid. It enables users to mint and redeem leveraged tokens (LTs) for over 200 assets with up to 10x leverage. All LTs are backed by Hyperliquid perpetual futures contracts. |   [Report](https://github.com/GuardianAudits/Audits/blob/main/Bounce/Bounce_Leveraged_Token_Protocol_Review_report.pdf)   |
+|3Jane (Solidity)             | Sherlock Collaborative Audit  |Credit-based money market enabling unsecured credit lines backed by verifiable crypto proofs. | [Report](https://github.com/Kirkeelee/AuditReports/blob/main/2025.08.26%20-%20Final%20-%203Jane%20Collaborative%20Audit%20Report%201756227448.pdf)|
+|Seamless Protocol - Leverage Tokens (Solidity) | Sherlock Collaborative Audit  | Leverage tokens simplifying complex DeFi strategies into tradeable ERC-20 tokens. | [Report](https://github.com/Kirkeelee/AuditReports/blob/main/2025.06.05%20-%20Final%20-%20Seamless%20Protocol%20Collaborative%20Audit%20Report%201749131188.pdf)|
 
----
+## Contests
+[Sherlock Profile with all contest activity](https://audits.sherlock.xyz/watson/Kirkeelee)
 
-## ⚔️ Public Audit Contests
+| Project                                | Description | Findings (M/H) |
+|----------------------------------------|-------------|----------------|
+| Reflector V3 (Rust)                     |Decentralized price feed oracle for Stellar DeFi smart contracts to support derivatives, lending, and asset management. | 1H, 1M|
+|Reserve Money (Solidity)                |    Decentralized treasury protocol accumulating 1 million ETH powered by community and DeFi.        | 1H, 3M         |
+|Dango Dex (Rust)                        |   All-in-one DeFi L1 chain running on its own Rust-based virtual machine.             |   1M      |
+|Super DCA Liquidity Network (Solidity) |  DCA liquidity network powered by Uniswap V4 Hooks.            |  2H, 1M        |
+|Mellow Flexible Vaults (Solidity)       |    Mellow is modular vault infrastructure built for institutional-grade asset management on EVM chains.         |  1M            |
+|Succinct Network (Solidity)               |Decentralized marketplace for zero-knowledge proof generation and verification.  | 1M       |
+|DODO Cross-Chain DEX (Solidity)         |Cross-chain DEX built on ZetaChain's infrastructure.          |1M             |
+|Lend (Solidity)                         |      Cross-chain lending protocol with real yield extraction.      |   8H, 2M       |
+|Native Smart Contracts V2 (Solidity)     |  Platform for building token liquidity as an alternative to traditional AMMs.       | 1H, 2M         | 
+|Starknet Perps (Cairo)                 |    Decentralized perpetuals exchange on Starknet with self-custody and trustless settlement.          | 1H, 1L         |
+| Gamma Liquidity Management (Solidity) |      Leveraged trading system on the GMX decentralized exchange.         | 2M             |
+| Blend V2 (Rust)                        |    A liquidity protocol primitive built on Stellar.         | 2M             |
+| Rova (Solidity, Move)                  |     Rova is a high quality onchain launchpad focused on small ticket, global retail public token sales.        | 1M             |
+| Zaros Part2 (Solidity)                 |          Perpetuals DEX powered by Boosted Restaking Vaults, maximizing LP yield.  | 2H             |
+| Plaza Finance (Solidity)               |    The Public Square for Bonds and Leverage on Base         | 1H, 1M         |
+| FlatMoney v2 Update (Solidity)         |  Protocol update enabling bespoke derivative markets with different collateral and market assets.            | 2M             |
+| Autonomint Colored Dollar V1 (Solidity)|           Delta-neutral stablecoin fully backed by crypto assets at 100% synthetic LTV.   | 1H             |
+| Chiliz Chain System Contracts (Solidity)|       Sports-focused blockchain with EVM-compatible POSA layer.      | 2H             |
+| Covalent - EWM Light Client (Solidity)|          Modular data infrastructure layer solving long-term data availability on Ethereum.     | 1M             |
+| Index x Morpho Leverage Integration (Solidity)|     Tokenized leverage positions using the Morpho lending protocol.    | 1M             |
+| AXION (Solidity)                       |    DeFi stablecoin with collateral deployed in onchain liquidity pools maintained by AMO.         | 2M             |
+| uniswap-v4 (Solidity)                  |         Peer-to-peer system for exchanging ERC-20 tokens on Ethereum.   | FV              |
+| Cork Protocol (Solidity)               |   Protocol for pricing, hedging, and trading risk.          | 1M             |
+| Midas - Instant Minter/Redeemer (Solidity)|     RWA token issuance with instant minting and redemption features.     | 1M             |
+| MakerDAO Endgame (Solidity)            |   Fundamental transformation of MakerDAO improving growth, resilience, and accessibility.         | —              |
+| Velocimeter (Solidity)                 |  ve33 DEX with veLP, permissionless gauges, and demand-driven emissions.          | 1H             |
+| Euler-v2 (Solidity)                    |   Modular lending platform with the Euler Vault Kit for customizable lending vaults.          | FV              |
+| Kwenta x Perennial Integration Update (Solidity)|   Perennial MultiInvoker extension enabling Kwenta's 1-click trading via delegated operators.  | —          |
+| LoopFi (Solidity)                      |        Dedicated lending market for Ethereum carry trades using Liquid Restaking Tokens as collateral.       | 1H             |
+| xKeeper (Solidity)                     |Keeper network aggregator decentralizing onchain DeFi automation.            | 1M             |
+| Tokemak (Solidity)                     |         Tokemak Autopilot managing liquidity deployment through ERC4626-compatible vaults.    | FV              |
+| Althea Liquid Infrastructure (Solidity)|      Protocol enabling tokenization and investment in real-world assets accruing revenue onchain.   | 1H             |
+| Ion Protocol (Solidity)                |     Decentralized money market purpose-built for staked and restaked assets.| FV              |
+| USSD (Solidity)                        |         Censorship-resistant, crypto-backed, autonomous, multi-collateralized stablecoin.   | 1H             |
 
-Full contest history: [Sherlock Watson Profile](https://audits.sherlock.xyz/watson/Kirkeelee)
-
-| Project | Description | Findings (M/H) |
-|---|---|---|
-| Reflector V3 (Rust · Stellar Soroban) | Decentralized price-feed oracle for Stellar Soroban DeFi smart contracts supporting derivatives, lending, and asset management. | 1H, 1M |
-| Reserve Money (Solidity) | Decentralized treasury protocol accumulating 1 million ETH powered by community and DeFi. | 1H, 3M |
-| Dango DEX (Rust) | All-in-one DeFi L1 chain running on its own Rust-based virtual machine. | 1M |
-| Super DCA Liquidity Network (Solidity) | DCA liquidity network powered by Uniswap V4 Hooks. | 2H, 1M |
-| Mellow Flexible Vaults (Solidity) | Modular ERC-4626 vault infrastructure built for institutional-grade asset management on EVM chains. | 1M |
-| Succinct Network (Solidity) | Decentralized marketplace for zero-knowledge proof generation and verification. | 1M |
-| DODO Cross-Chain DEX (Solidity) | Cross-chain DEX built on ZetaChain's infrastructure. | 1M |
-| Lend (Solidity) | Cross-chain lending protocol with real yield extraction. | 8H, 2M |
-| Native Smart Contracts V2 (Solidity) | Platform for building token liquidity as an alternative to traditional AMMs. | 1H, 2M |
-| Starknet Perps (Cairo · Starknet) | Decentralized perpetuals exchange on Starknet with self-custody and trustless settlement. | 1H, 1L |
-| Gamma Liquidity Management (Solidity) | Leveraged trading system on the GMX decentralized exchange. | 2M |
-| Blend V2 (Rust · Stellar Soroban) | Core liquidity and lending protocol primitive built on Stellar Soroban (+ Certora formal verification). | 2M |
-| Rova (Solidity, Move) | On-chain launchpad focused on small-ticket, global retail public token sales. | 1M |
-| Zaros Part 2 (Solidity) | Perpetuals DEX powered by Boosted Restaking Vaults, maximizing LP yield. | 2H |
-| Plaza Finance (Solidity) | Bonds and leverage protocol on Base. | 1H, 1M |
-| FlatMoney v2 Update (Solidity) | Protocol update enabling bespoke derivative markets with different collateral and market assets. | 2M |
-| Autonomint Colored Dollar V1 (Solidity) | Delta-neutral stablecoin fully backed by crypto assets at 100% synthetic LTV. | 1H |
-| Chiliz Chain System Contracts (Solidity) | Sports-focused blockchain with EVM-compatible POSA layer. | 2H |
-| Covalent - EWM Light Client (Solidity) | Modular data infrastructure layer solving long-term data availability on Ethereum. | 1M |
-| Index x Morpho Leverage Integration (Solidity) | Tokenized leverage positions using the Morpho lending protocol. | 1M |
-| AXION (Solidity) | DeFi stablecoin with collateral deployed in on-chain liquidity pools maintained by AMO. | 2M |
-| Uniswap V4 (Solidity) | Peer-to-peer AMM singleton & periphery contracts on Ethereum. | FV |
-| Cork Protocol (Solidity) | Protocol for pricing, hedging, and trading risk. | 1M |
-| Midas - Instant Minter/Redeemer (Solidity) | RWA token issuance with instant minting and redemption features. | 1M |
-| MakerDAO Endgame (Solidity) | Fundamental transformation of MakerDAO improving growth, resilience, and accessibility. | — |
-| Velocimeter (Solidity) | ve(3,3) DEX with veLP, permissionless gauges, and demand-driven emissions. | 1H |
-| Euler V2 (Solidity) | Modular lending platform with the Euler Vault Kit for customizable ERC-4626 lending vaults. | FV |
-| Kwenta x Perennial Integration Update (Solidity) | Perennial MultiInvoker extension enabling Kwenta's 1-click trading via delegated operators. | — |
-| LoopFi (Solidity) | Dedicated lending market for Ethereum carry trades using Liquid Restaking Tokens as collateral. | 1H |
-| xKeeper (Solidity) | Keeper network aggregator decentralizing on-chain DeFi automation. | 1M |
-| Tokemak (Solidity) | Tokemak Autopilot managing liquidity deployment through ERC-4626-compatible vaults. | FV |
-| Althea Liquid Infrastructure (Solidity) | Protocol enabling tokenization and investment in real-world assets accruing revenue on-chain. | 1H |
-| Ion Protocol (Solidity) | Decentralized money market purpose-built for staked and restaked assets. | FV |
-| USSD (Solidity) | Censorship-resistant, crypto-backed, autonomous, multi-collateralized stablecoin. | 1H |
-
-*FV: Certora formal verification contest.*
+FV: formal verification contest.
 
 ---
 
@@ -130,14 +126,22 @@ Full contest history: [Sherlock Watson Profile](https://audits.sherlock.xyz/wats
 
 ---
 
-## 🔗 Verified Profiles & Contact
+# Profile Pages
+[Sherlock](https://audits.sherlock.xyz/watson/Kirkeelee)
 
-- **Agent-Readable Summary:** [llms.txt](https://raw.githubusercontent.com/Kirkeelee/Kirkeelee/main/llms.txt)
-- **Audit Reports:** [github.com/Kirkeelee/AuditReports](https://github.com/Kirkeelee/AuditReports)
-- **Sherlock:** [audits.sherlock.xyz/watson/Kirkeelee](https://audits.sherlock.xyz/watson/Kirkeelee)
-- **Code4rena:** [code4rena.com/@Kirkeelee](https://code4rena.com/@Kirkeelee)
-- **Cantina:** [cantina.xyz/u/kirkeelee](https://cantina.xyz/u/kirkeelee)
-- **CodeHawks:** [profiles.cyfrin.io/u/kirkeelee](https://profiles.cyfrin.io/u/kirkeelee)
-- **Immunefi:** [immunefi.com/profile/Kirkeelee](https://immunefi.com/profile/Kirkeelee/)
+[Code4rena](https://code4rena.com/@Kirkeelee)
+
+[Codehawks](https://profiles.cyfrin.io/u/kirkeelee)
+
+[Cantina](https://cantina.xyz/u/kirkeelee)
+
+[Immunefi](https://immunefi.com/profile/Kirkeelee/)
+
+
+## 🔗 Links
 - **X (Twitter):** [@kirkeelee](https://x.com/kirkeelee)
 - **Telegram:** [@Oxker2](https://t.me/Oxker2)
+- **Audit Reports:** [View All Reports](https://github.com/Kirkeelee/AuditReports)
+- **Agent-Readable Summary:** [llms.txt](https://raw.githubusercontent.com/Kirkeelee/Kirkeelee/main/llms.txt)
+
+---
