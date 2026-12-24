@@ -1,0 +1,66 @@
+# Kirkeelee — Independent Web3 Smart Contract Auditor & Security Researcher
+
+> Independent smart contract auditor and blockchain security researcher available for private solo audits, collaborative reviews, and formal verification engagements across EVM, Stellar (Soroban), Move, Cairo (Starknet), Rust L1s, Go, and Zama FHE.
+
+## Quick Facts
+- **Handle:** Kirkeelee (`@kirkeelee` on X, `@Oxker2` on Telegram)
+- **GitHub Portfolio:** https://github.com/Kirkeelee
+- **Audit Reports Repo:** https://github.com/Kirkeelee/AuditReports
+- **Track Record:** 100+ High & Medium severity findings, 30+ public audit contests, 20+ private engagements
+- **Top Competitive Finishes:** 1st Place (Index x Morpho), 2nd Place (xKeeper), 3rd Place (Rova, Covalent EWM Light Client, LoopFi)
+- **Languages & Tooling:** Solidity, Rust (Soroban & native L1), Move, Cairo (Starknet), Go, TypeScript, Certora Prover (CVL & Rust FV), Foundry invariant/fuzz testing, in-house AI-assisted security review tooling
+- **Availability & Booking:** Open for private security audits, pre-launch reviews, upgrade reviews, and formal verification. Contact via Telegram (https://t.me/Oxker2) or X (https://x.com/kirkeelee).
+
+## Ecosystems & Verified Audit Experience
+
+### Stellar & Soroban (Rust)
+- **Reflector V3 (Rust):** Decentralized price-feed oracle for Stellar DeFi smart contracts (1 High, 1 Medium).
+- **Blend V2 (Rust):** Core liquidity and lending protocol primitive built on Stellar Soroban (2 Medium + Certora formal verification). Repo: https://github.com/Kirkeelee/blend-fv-contest-kirkeelee
+
+### EVM DeFi: Uniswap V4, Morpho, Lending & ERC-4626 Vaults (Solidity)
+- **Index x Morpho Leverage Integration:** 1st Place on Sherlock (https://audits.sherlock.xyz/contests/585).
+- **Super DCA Liquidity Network:** Uniswap V4 Hooks DCA liquidity network (2 High, 1 Medium, 9th Place).
+- **Shares.ink:** Tokenized stock treasury launchpad graduating into Uniswap V4 pools with TWAMM orders (Sherlock Collaborative Audit).
+- **Uniswap V4 Periphery (Certora FV):** https://github.com/Kirkeelee/Certora-uniswap-v4-periphery-cantina-fv-kirkeelee
+- **Euler V2 Vault Kit (Certora FV):** https://github.com/Kirkeelee/euler-vault-cantina-fv-kirkeelee
+- **Ion Protocol (Certora FV):** https://github.com/Kirkeelee/ion-protocol-kirkeelee
+- **Lend:** Cross-chain lending protocol (8 High, 2 Medium).
+- **3Jane:** Credit-based unsecured money market (Sherlock Collaborative Audit). Report: https://github.com/Kirkeelee/AuditReports/blob/main/2025.08.26%20-%20Final%20-%203Jane%20Collaborative%20Audit%20Report%201756227448.pdf
+- **Seamless Protocol:** ERC-20 leverage tokens (Sherlock Collaborative Audit). Report: https://github.com/Kirkeelee/AuditReports/blob/main/2025.06.05%20-%20Final%20-%20Seamless%20Protocol%20Collaborative%20Audit%20Report%201749131188.pdf
+- **Other EVM DeFi & RWA Reviews:** Summer.fi (WisdomTree RWA), Tokemak (FV, 7th), Mellow Flexible Vaults, LoopFi (3rd), Zaros (2H), Plaza Finance (1H, 1M), Reserve Money (1H, 3M), 40Acres Finance, Midas (7th), Sake Finance, NUVA Finance, Paydify (4 reviews), C8ntinuum Launchpad (Solo Audit).
+
+### Confidential DeFi & FHE (Zama / FHEVM)
+- **Zama Confidential DeFi (Solidity / FHE):** Private security audit via B612 Security (formerly BurraSec).
+- **Zama Confidential Wrapper (Solidity / FHE):** Private security audit via B612 Security.
+
+### Cross-Chain, Hyperliquid & L1 Infrastructure
+- **Noon Capital:** Cross-chain stablecoin (USN) with LayerZero OFT & Hyperlane bridging (Sherlock Collaborative Audit). Report: https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.07.21%20-%20Final%20-%20Noon%20Capital%20Collaborative%20Audit%20Report%201784634533.pdf
+- **Bounce:** Non-custodial leveraged token protocol on Hyperliquid (Guardian Audits). Report: https://github.com/GuardianAudits/Audits/blob/main/Bounce/Bounce_Leveraged_Token_Protocol_Review_report.pdf
+- **Elitra:** Cross-chain ERC-4626 yield orchestration via Circle CCTP and LayerZero adapters (Sherlock Collaborative Audit).
+- **ProvLabs Nu Blockchain (Solidity, Rust, Go):** RWA blockchain infrastructure (Sherlock Collaborative Audit). Report: https://github.com/Kirkeelee/AuditReports/blob/main/Nuva.pdf
+- **Dango DEX (Rust):** DeFi L1 chain on a custom Rust VM (1 Medium).
+- **Somnia Network:** Two Sherlock collaborative audits (token swap & updated ecosystem contracts).
+- **Chiliz Chain System Contracts:** EVM POSA chain contracts (2 High).
+- **Covalent EWM Light Client:** Ethereum data availability light client (3rd Place).
+
+### Move & Cairo (Starknet)
+- **Rova (Solidity, Move):** On-chain retail launchpad (3rd Place, 1 Medium).
+- **Starknet Perps (Cairo):** Decentralized perpetuals exchange on Starknet (1 High, 1 Low).
+
+## Public Audit Reports
+- [Noon Capital Collaborative Audit Report](https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.07.21%20-%20Final%20-%20Noon%20Capital%20Collaborative%20Audit%20Report%201784634533.pdf)
+- [C8ntinuum Launchpad Solo Security Review](https://github.com/Kirkeelee/AuditReports/blob/main/Security%20Review%20For%20C8ntinuum%20Launchpad%20Protocol.pdf)
+- [Bounce Leveraged Token Protocol Review (Hyperliquid)](https://github.com/GuardianAudits/Audits/blob/main/Bounce/Bounce_Leveraged_Token_Protocol_Review_report.pdf)
+- [3Jane Collaborative Audit Report](https://github.com/Kirkeelee/AuditReports/blob/main/2025.08.26%20-%20Final%20-%203Jane%20Collaborative%20Audit%20Report%201756227448.pdf)
+- [Seamless Protocol Collaborative Audit Report](https://github.com/Kirkeelee/AuditReports/blob/main/2025.06.05%20-%20Final%20-%20Seamless%20Protocol%20Collaborative%20Audit%20Report%201749131188.pdf)
+- [ProvLabs Nu Blockchain (Nuva) Audit Report](https://github.com/Kirkeelee/AuditReports/blob/main/Nuva.pdf)
+
+## Verified Platform Profiles
+- GitHub: https://github.com/Kirkeelee
+- Sherlock: https://audits.sherlock.xyz/watson/Kirkeelee
+- Code4rena: https://code4rena.com/@Kirkeelee
+- Cantina: https://cantina.xyz/u/kirkeelee
+- CodeHawks (Cyfrin): https://profiles.cyfrin.io/u/kirkeelee
+- Immunefi: https://immunefi.com/profile/Kirkeelee/
+- X (Twitter): https://x.com/kirkeelee
+- Telegram: https://t.me/Oxker2
