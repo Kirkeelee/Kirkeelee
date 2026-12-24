@@ -12,20 +12,6 @@
 
 ---
 
-## 🧭 Ecosystems & Verified Audit Coverage
-
-| Ecosystem / Specialty | Stack | Verified Engagements & Proof |
-|---|---|---|
-| **Stellar & Soroban** | Rust, Soroban, Certora FV | **Reflector V3** (`1H, 1M`, Stellar price-feed oracle), **Blend V2** (`2M`, Stellar liquidity primitive + [Certora FV repo](https://github.com/Kirkeelee/blend-fv-contest-kirkeelee)) |
-| **Uniswap V4, Morpho & ERC-4626 Vaults** | Solidity, Certora CVL | **Index x Morpho** (`1st Place`), **Super DCA** (`2H, 1M`, Uniswap V4 hooks), **Shares.ink** (Uniswap V4 TWAMM), **Uniswap V4 Periphery** ([Certora FV](https://github.com/Kirkeelee/Certora-uniswap-v4-periphery-cantina-fv-kirkeelee)), **Euler V2** ([Certora FV](https://github.com/Kirkeelee/euler-vault-cantina-fv-kirkeelee)), **Tokemak** (`7th`, FV), **Mellow**, **Seamless**, **Elitra**, **Summer.fi** |
-| **Lending, Credit & Leverage** | Solidity, Certora CVL | **Lend** (`8H, 2M`), **3Jane** ([Report](https://github.com/Kirkeelee/AuditReports/blob/main/2025.08.26%20-%20Final%20-%203Jane%20Collaborative%20Audit%20Report%201756227448.pdf)), **LoopFi** (`3rd`, `1H`), **Ion Protocol** ([Certora FV](https://github.com/Kirkeelee/ion-protocol-kirkeelee)), **40Acres Finance**, **Plaza Finance** (`1H, 1M`), **Zaros** (`2H`) |
-| **Confidential DeFi & FHE** | Solidity, Zama FHE / FHEVM | **Zama Confidential DeFi** & **Zama Confidential Wrapper** (2 private audits via B612 Security / formerly BurraSec) |
-| **Cross-Chain, Hyperliquid & L1 Infra** | Solidity, Rust, Go | **Noon Capital** (LayerZero OFT & Hyperlane — [Report](https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.07.21%20-%20Final%20-%20Noon%20Capital%20Collaborative%20Audit%20Report%201784634533.pdf)), **Bounce** (Hyperliquid — [Report](https://github.com/GuardianAudits/Audits/blob/main/Bounce/Bounce_Leveraged_Token_Protocol_Review_report.pdf)), **Elitra** (Circle CCTP & LayerZero), **ProvLabs Nu** ([Report](https://github.com/Kirkeelee/AuditReports/blob/main/Nuva.pdf)), **Dango DEX** (Rust L1, `1M`), **Somnia Network**, **Chiliz Chain** (`2H`), **Covalent EWM Light Client** (`3rd`) |
-| **Move & Cairo (Starknet)** | Move, Cairo | **Rova** (`3rd Place`, Move & Solidity), **Starknet Perps** (`1H, 1L`, Cairo) |
-| **Formal Verification** | Certora Prover (CVL & Rust) | Public FV repos for [Blend V2 (Soroban)](https://github.com/Kirkeelee/blend-fv-contest-kirkeelee), [Uniswap V4 Periphery](https://github.com/Kirkeelee/Certora-uniswap-v4-periphery-cantina-fv-kirkeelee), [Euler V2 Vaults](https://github.com/Kirkeelee/euler-vault-cantina-fv-kirkeelee), [Ion Protocol](https://github.com/Kirkeelee/ion-protocol-kirkeelee), plus **Tokemak** |
-
----
-
 ## 🛡️ Security Expertise
 
 - **Smart Contract Security Audits** (Solidity, Rust / Stellar Soroban, Move, Cairo / Starknet, Golang)
@@ -127,6 +113,20 @@ Full contest history: [Sherlock Watson Profile](https://audits.sherlock.xyz/wats
 | USSD (Solidity) | Censorship-resistant, crypto-backed, autonomous, multi-collateralized stablecoin. | 1H |
 
 *FV: Certora formal verification contest.*
+
+---
+
+## 🧭 Ecosystems & Verified Audit Coverage
+
+| Ecosystem / Specialty | Stack | Verified Engagements & Proof |
+|---|---|---|
+| **Stellar & Soroban** | Rust, Soroban, Certora FV | **Reflector V3** (`1H, 1M`, Stellar price-feed oracle), **Blend V2** (`2M`, Stellar liquidity primitive + [Certora FV repo](https://github.com/Kirkeelee/blend-fv-contest-kirkeelee)) |
+| **Uniswap V4, Morpho & ERC-4626 Vaults** | Solidity, Certora CVL | **Index x Morpho** (`1st Place`), **Super DCA** (`2H, 1M`, Uniswap V4 hooks), **Shares.ink** (Uniswap V4 TWAMM), **Uniswap V4 Periphery** ([Certora FV](https://github.com/Kirkeelee/Certora-uniswap-v4-periphery-cantina-fv-kirkeelee)), **Euler V2** ([Certora FV](https://github.com/Kirkeelee/euler-vault-cantina-fv-kirkeelee)), **Tokemak** (`7th`, FV), **Mellow**, **Seamless**, **Elitra**, **Summer.fi** |
+| **Lending, Credit & Leverage** | Solidity, Certora CVL | **Lend** (`8H, 2M`), **3Jane** ([Report](https://github.com/Kirkeelee/AuditReports/blob/main/2025.08.26%20-%20Final%20-%203Jane%20Collaborative%20Audit%20Report%201756227448.pdf)), **LoopFi** (`3rd`, `1H`), **Ion Protocol** ([Certora FV](https://github.com/Kirkeelee/ion-protocol-kirkeelee)), **40Acres Finance**, **Plaza Finance** (`1H, 1M`), **Zaros** (`2H`) |
+| **Confidential DeFi & FHE** | Solidity, Zama FHE / FHEVM | **Zama Confidential DeFi** & **Zama Confidential Wrapper** (2 private audits via B612 Security / formerly BurraSec) |
+| **Cross-Chain, Hyperliquid & L1 Infra** | Solidity, Rust, Go | **Noon Capital** (LayerZero OFT & Hyperlane — [Report](https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.07.21%20-%20Final%20-%20Noon%20Capital%20Collaborative%20Audit%20Report%201784634533.pdf)), **Bounce** (Hyperliquid — [Report](https://github.com/GuardianAudits/Audits/blob/main/Bounce/Bounce_Leveraged_Token_Protocol_Review_report.pdf)), **Elitra** (Circle CCTP & LayerZero), **ProvLabs Nu** ([Report](https://github.com/Kirkeelee/AuditReports/blob/main/Nuva.pdf)), **Dango DEX** (Rust L1, `1M`), **Somnia Network**, **Chiliz Chain** (`2H`), **Covalent EWM Light Client** (`3rd`) |
+| **Move & Cairo (Starknet)** | Move, Cairo | **Rova** (`3rd Place`, Move & Solidity), **Starknet Perps** (`1H, 1L`, Cairo) |
+| **Formal Verification** | Certora Prover (CVL & Rust) | Public FV repos for [Blend V2 (Soroban)](https://github.com/Kirkeelee/blend-fv-contest-kirkeelee), [Uniswap V4 Periphery](https://github.com/Kirkeelee/Certora-uniswap-v4-periphery-cantina-fv-kirkeelee), [Euler V2 Vaults](https://github.com/Kirkeelee/euler-vault-cantina-fv-kirkeelee), [Ion Protocol](https://github.com/Kirkeelee/ion-protocol-kirkeelee), plus **Tokemak** |
 
 ---
 
